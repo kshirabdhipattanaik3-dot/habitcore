@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .monthly-stats {
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(26, 188, 156, 0.1));
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #27ae60;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .stat-number {
+      font-size: 36px;
+      color: #27ae60;
+      font-weight: bold;
+    }
+
+    .stat-label {
+      color: #666;
+      font-size: 12px;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+
+    .habit-stats-list {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      margin-top: 15px;
+    }
+
+    .habit-stats-list h4 {
+      margin: 0 0 15px 0;
+      color: #27ae60;
+    }
+
+    .habit-stat-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+      font-size: 14px;
+    }
+
+    .habit-stat-item:last-child {
+      border-bottom: none;
+    }
+
+    .habit-stat-name {
+      color: #333;
+      font-weight: 500;
+    }
+
+    .habit-stat-count {
+      background: #27ae60;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .notification-banner {
+      background: #27ae60;
+      color: white;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .notification-banner.show {
+      display: flex;
+      animation: slideIn 0.5s ease;
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateY(-20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .close-notification {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .current-date {
+      font-size: 18px;
+      color: #27ae60;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body onload="initDashboard()">
+
+<div class="container">
+  <h2>Your Habits Dashboard</h2>
+  <div id="currentDate" class="current-date">📅 Today: <span id="dateDisplay"></span></div>
+
+  <div id="notificationBanner" class="notification-banner">
+    <span id="notificationText">✅ Great job! Keep up the momentum!</span>
+    <button class="close-notification" onclick="closeNotification()">×</button>
+  </div>
+
+  <div class="form-section">
+    <input id="habitInput" placeholder="New habit">
+    <button onclick="addHabit()">Add Habit</button>
+  </div>
+
+  <div class="search-section">
+    <input id="searchInput" placeholder="Search habits..." onkeyup="searchHabits()">
+  </div>
+
+  <ul id="habitList"></ul>
+
+  <!-- Monthly Track Records -->
+  <div class="monthly-stats">
+    <h3>📊 Monthly Track Records</h3>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number" id="monthLabel">Loading...</div>
+        <div class="stat-label">Current Month</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="totalHabitsCount">0</div>
+        <div class="stat-label">Total Habits</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="totalCompletionsCount">0</div>
+        <div class="stat-label">Completions</div>
+      </div>
+    </div>
+    
+    <div class="habit-stats-list">
+      <h4>Habit Breakdown for this Month</h4>
+      <div id="habitStatsList"></div>
+    </div>
+  </div>
+
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

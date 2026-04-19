@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About - HabitCore</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-container {
+      max-width: 800px;
+      margin: 0 auto;
+      margin-left: 220px;
+      padding: 40px 30px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      position: relative;
+      z-index: 10;
+    }
+
+    .about-container h1 {
+      color: #27ae60;
+      font-size: 42px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .about-container h2 {
+      color: #1abc9c;
+      font-size: 28px;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #27ae60;
+      padding-bottom: 10px;
+    }
+
+    .about-container p {
+      color: #333;
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .feature-box {
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(26, 188, 156, 0.1));
+      padding: 20px;
+      border-radius: 10px;
+      border-left: 4px solid #27ae60;
+    }
+
+    .feature-box h3 {
+      color: #27ae60;
+      margin: 0 0 10px 0;
+      font-size: 18px;
+    }
+
+    .feature-box p {
+      margin: 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .mission-section {
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.05), rgba(26, 188, 156, 0.05));
+      padding: 25px;
+      border-radius: 15px;
+      margin: 20px 0;
+    }
+
+    .mission-section h3 {
+      color: #1abc9c;
+      font-size: 22px;
+      margin-top: 0;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      margin: 30px 0;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 20px;
+      background: rgba(39, 174, 96, 0.1);
+      border-radius: 10px;
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .stat-number {
+      font-size: 32px;
+      color: #27ae60;
+      font-weight: bold;
+    }
+
+    .stat-label {
+      color: #666;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: linear-gradient(135deg, #27ae60 0%, #1abc9c 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .back-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(39, 174, 96, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="login.html" class="nav-link">Login</a>
+  </div>
+</nav>
+
+<div class="about-container">
+  <h1>🌟 HabitCore</h1>
+  <p style="text-align: center; color: #27ae60; font-style: italic; font-size: 18px;">Build Better Habits, Transform Your Life</p>
+
+  <h2>About HabitCore</h2>
+  <p>
+    HabitCore is a modern, intelligent habit tracking application designed to help you develop lasting habits and achieve your personal goals. Whether you're looking to improve productivity, health, fitness, or personal development, HabitCore provides the tools you need to stay consistent and motivated.
+  </p>
+
+  <div class="mission-section">
+    <h3>🎯 Our Mission</h3>
+    <p>
+      We believe that small, consistent actions lead to remarkable transformations. Our mission is to make habit tracking simple, intuitive, and empowering by providing users with a platform that celebrates progress, tracks streaks, and keeps them accountable every single day.
+    </p>
+  </div>
+
+  <h2>Key Features</h2>
+  <div class="features-grid">
+    <div class="feature-box">
+      <h3>📊 Streak Tracking</h3>
+      <p>Monitor your daily consistency with visual streak counters. Watch your progress grow day after day!</p>
+    </div>
+    <div class="feature-box">
+      <h3>✅ Daily Check-ins</h3>
+      <p>Mark habits as completed each day and maintain your momentum with simple one-click confirmations.</p>
+    </div>
+    <div class="feature-box">
+      <h3>🔄 Flexible Management</h3>
+      <p>Adjust, reset, or reduce streaks anytime. Life happens—we give you full control over your data.</p>
+    </div>
+    <div class="feature-box">
+      <h3>🔍 Smart Search</h3>
+      <p>Quickly find and filter habits from your growing list with our intuitive search functionality.</p>
+    </div>
+    <div class="feature-box">
+      <h3>🔐 Secure Accounts</h3>
+      <p>Your data is encrypted and secure. Only you can access your personal habit tracking information.</p>
+    </div>
+    <div class="feature-box">
+      <h3>📱 User-Friendly Design</h3>
+      <p>Beautiful, responsive interface that works seamlessly on all your devices.</p>
+    </div>
+  </div>
+
+  <h2>Why Choose HabitCore?</h2>
+  <p>
+    <strong>✓ Simplicity First:</strong> No complicated features or overwhelming dashboards. Just the essentials to build habits effectively.<br><br>
+    <strong>✓ Science-Backed:</strong> Built on habit formation psychology. Streaks create motivation, and our app makes tracking them easy.<br><br>
+    <strong>✓ Complete Control:</strong> From reducing streaks to resetting them, you have complete control over your habit data.<br><br>
+    <strong>✓ Supportive Community:</strong> Join thousands of users working on their personal development goals.
+  </p>
+
+  <div class="stats">
+    <div class="stat-item">
+      <div class="stat-number">∞</div>
+      <div class="stat-label">Unlimited Habits</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">30</div>
+      <div class="stat-label">Days Challenge</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">24/7</div>
+      <div class="stat-label">Always Available</div>
+    </div>
+  </div>
+
+  <h2>How It Works</h2>
+  <p>
+    <strong>1. Sign Up:</strong> Create your secure HabitCore account in seconds.<br><br>
+    <strong>2. Add Habits:</strong> List the habits you want to build (anything from reading to exercise to meditation).<br><br>
+    <strong>3. Track Daily:</strong> Check in each day to mark habits as complete and build your streak.<br><br>
+    <strong>4. Stay Consistent:</strong> Watch your streaks grow and celebrate your progress!
+  </p>
+
+  <div class="mission-section">
+    <h3>💡 Did You Know?</h3>
+    <p>
+      Research shows it takes an average of 66 days to form a new habit. HabitCore helps you maintain streaks beyond this critical period, ensuring your habits stick for life!
+    </p>
+  </div>
+
+  <h2>Get Started Today</h2>
+  <p>
+    Ready to transform your life through better habits? <a href="register.html" style="color: #27ae60; font-weight: bold; text-decoration: none;">Sign up now</a> and start your journey to becoming the best version of yourself!
+  </p>
+
+  <a href="index.html" class="back-link">← Back to Home</a>
+</div>
+
+</body>
+</html>
